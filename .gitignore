@@ -1,5 +1,6 @@
 venv/
 chroma_db/
+chroma_db_lc/
 tickets.json
 __pycache__/
 *.pyc
